@@ -1,18 +1,5 @@
 [
   {
-    "mediaId": 192867,
-    "idMal": 61694,
-    "title": null,
-    "format": "TV_SHORT",
-    "duration": 4,
-    "episodeNumber": 1,
-    "episodeDate": "2026-06-03T01:00:00Z",
-    "addedAt": "2026-06-03T01:00:19Z",
-    "dateType": "historical",
-    "projected": false,
-    "source": "RockinChaos/AniSchedule"
-  },
-  {
     "mediaId": 180745,
     "idMal": 59708,
     "title": null,
@@ -17350,19 +17337,6 @@
     "episodeNumber": 7,
     "episodeDate": "2026-11-29T16:00:00Z",
     "addedAt": "2026-11-29T16:00:05Z",
-    "dateType": "historical",
-    "projected": false,
-    "source": "RockinChaos/AniSchedule"
-  },
-  {
-    "mediaId": 212667,
-    "idMal": 64298,
-    "title": null,
-    "format": "ONA",
-    "duration": 7,
-    "episodeNumber": 8,
-    "episodeDate": "2026-11-29T16:05:00Z",
-    "addedAt": "2026-11-29T16:05:23Z",
     "dateType": "historical",
     "projected": false,
     "source": "RockinChaos/AniSchedule"
