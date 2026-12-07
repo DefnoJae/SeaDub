@@ -4,52 +4,10 @@
     "idMal": 63098,
     "title": "PSYREN",
     "episodeNumber": 6,
-    "episodeDate": "2026-11-30T14:30:00Z",
+    "episodeDate": "2026-12-07T14:30:00Z",
     "totalEpisodes": null,
     "format": "TV",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx204011-j45RZoqYbdZK.jpg",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": "Delayed",
-    "verified": true,
-    "dateType": "confirmed",
-    "projected": false,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "RockinChaos/AniSchedule"
-  },
-  {
-    "mediaId": 185874,
-    "idMal": 60636,
-    "title": "BLEACH: Thousand-Year Blood War - The Calamity",
-    "episodeNumber": 10,
-    "episodeDate": "2026-11-30T16:30:00Z",
-    "totalEpisodes": 10,
-    "format": "TV",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx185874-aU3e6tBT6wwA.jpg",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "confirmed",
-    "projected": false,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "RockinChaos/AniSchedule"
-  },
-  {
-    "mediaId": 196974,
-    "idMal": 62171,
-    "title": "The Classroom of the Black Cat and a Witch",
-    "episodeNumber": 3,
-    "episodeDate": "2026-12-01T16:00:00Z",
-    "totalEpisodes": 24,
-    "format": "TV",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx196974-mZk1uyrx0XNx.png",
     "delayed": false,
     "delayedIndefinitely": false,
     "delayedText": null,
@@ -66,8 +24,8 @@
     "mediaId": 207329,
     "idMal": 63431,
     "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-    "episodeNumber": 9,
-    "episodeDate": "2026-12-01T16:40:00Z",
+    "episodeNumber": 10,
+    "episodeDate": "2026-12-08T15:30:00Z",
     "totalEpisodes": 12,
     "format": "TV",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b207329-6VPeZIDfF4Sr.png",
@@ -84,11 +42,53 @@
     "source": "RockinChaos/AniSchedule"
   },
   {
+    "mediaId": 196974,
+    "idMal": 62171,
+    "title": "The Classroom of the Black Cat and a Witch",
+    "episodeNumber": 4,
+    "episodeDate": "2026-12-08T16:00:00Z",
+    "totalEpisodes": 24,
+    "format": "TV",
+    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx196974-mZk1uyrx0XNx.png",
+    "delayed": false,
+    "delayedIndefinitely": false,
+    "delayedText": null,
+    "verified": true,
+    "dateType": "confirmed",
+    "projected": false,
+    "batchRelease": false,
+    "batchStartEpisode": null,
+    "batchEndEpisode": null,
+    "episodeRangeLabel": null,
+    "source": "RockinChaos/AniSchedule"
+  },
+  {
+    "mediaId": 140842,
+    "idMal": 50250,
+    "title": "Chiikawa",
+    "episodeNumber": 30,
+    "episodeDate": "2026-12-08T17:00:00Z",
+    "totalEpisodes": null,
+    "format": "TV_SHORT",
+    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx140842-T0geOCa3zS0A.jpg",
+    "delayed": false,
+    "delayedIndefinitely": false,
+    "delayedText": null,
+    "verified": true,
+    "dateType": "confirmed",
+    "projected": false,
+    "batchRelease": false,
+    "batchStartEpisode": null,
+    "batchEndEpisode": null,
+    "episodeRangeLabel": null,
+    "source": "RockinChaos/AniSchedule"
+  },
+  {
     "mediaId": 21,
     "idMal": 21,
     "title": "ONE PIECE",
-    "episodeNumber": 1162,
-    "episodeDate": "2026-12-01T17:00:00Z",
+    "episodeNumber": 1163,
+    "episodeDate": "2026-12-08T17:00:00Z",
     "totalEpisodes": null,
     "format": "TV",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx21-ELSYx3yMPcKM.jpg",
@@ -109,13 +109,13 @@
     "idMal": 58518,
     "title": "Sasaki and Peeps Season 2",
     "episodeNumber": 7,
-    "episodeDate": "2026-12-02T13:00:00Z",
+    "episodeDate": "2026-12-09T13:00:00Z",
     "totalEpisodes": 12,
     "format": "TV",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx176314-lpvca6vjmkeO.jpg",
     "delayed": false,
     "delayedIndefinitely": false,
-    "delayedText": "Delayed",
+    "delayedText": null,
     "verified": true,
     "dateType": "confirmed",
     "projected": false,
@@ -130,13 +130,13 @@
     "idMal": 64084,
     "title": "The World's Strongest Witch",
     "episodeNumber": 7,
-    "episodeDate": "2026-12-02T13:00:00Z",
+    "episodeDate": "2026-12-09T13:00:00Z",
     "totalEpisodes": 12,
     "format": "TV",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx211778-0MXK5HqVFBYH.jpg",
     "delayed": false,
     "delayedIndefinitely": false,
-    "delayedText": "Delayed",
+    "delayedText": null,
     "verified": true,
     "dateType": "confirmed",
     "projected": false,
@@ -151,13 +151,13 @@
     "idMal": 52480,
     "title": "The Detective Is Already Dead Season 2",
     "episodeNumber": 7,
-    "episodeDate": "2026-12-02T13:30:00Z",
+    "episodeDate": "2026-12-09T13:30:00Z",
     "totalEpisodes": 13,
     "format": "TV",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx152677-gtJbgjE94lCN.png",
     "delayed": false,
     "delayedIndefinitely": false,
-    "delayedText": "Delayed",
+    "delayedText": null,
     "verified": true,
     "dateType": "confirmed",
     "projected": false,
@@ -172,13 +172,13 @@
     "idMal": 59204,
     "title": "Magic Knight Rayearth (2026)",
     "episodeNumber": 7,
-    "episodeDate": "2026-12-02T15:15:00Z",
+    "episodeDate": "2026-12-09T15:15:00Z",
     "totalEpisodes": null,
     "format": "TV",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx178868-mfp0HIHNJNAm.jpg",
     "delayed": false,
     "delayedIndefinitely": false,
-    "delayedText": "Delayed",
+    "delayedText": null,
     "verified": true,
     "dateType": "confirmed",
     "projected": false,
@@ -193,13 +193,13 @@
     "idMal": 62534,
     "title": "The Prince of Tennis II U-17 WORLD CUP: Final Member Selection Match",
     "episodeNumber": 8,
-    "episodeDate": "2026-12-02T16:00:00Z",
+    "episodeDate": "2026-12-09T16:00:00Z",
     "totalEpisodes": 13,
     "format": "TV",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx199068-2afNaytl50Ko.png",
     "delayed": false,
     "delayedIndefinitely": false,
-    "delayedText": "Delayed",
+    "delayedText": null,
     "verified": true,
     "dateType": "confirmed",
     "projected": false,
@@ -213,8 +213,8 @@
     "mediaId": 206949,
     "idMal": 63382,
     "title": "Nia Liston: The Merciless Maiden",
-    "episodeNumber": 3,
-    "episodeDate": "2026-12-02T17:00:00Z",
+    "episodeNumber": 4,
+    "episodeDate": "2026-12-09T17:00:00Z",
     "totalEpisodes": 25,
     "format": "TV",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx206949-4HYI3YuP0eLI.png",
@@ -234,8 +234,8 @@
     "mediaId": 159042,
     "idMal": 53913,
     "title": "Reincarnated as a Sword Season 2",
-    "episodeNumber": 7,
-    "episodeDate": "2026-12-02T17:00:00Z",
+    "episodeNumber": 8,
+    "episodeDate": "2026-12-09T17:00:00Z",
     "totalEpisodes": 12,
     "format": "ONA",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx159042-GGFwlDskc5vR.png",
@@ -255,8 +255,8 @@
     "mediaId": 172192,
     "idMal": 57612,
     "title": "A Returner's Magic Should be Special Season 2",
-    "episodeNumber": 9,
-    "episodeDate": "2026-12-02T17:15:00Z",
+    "episodeNumber": 10,
+    "episodeDate": "2026-12-09T17:15:00Z",
     "totalEpisodes": 12,
     "format": "TV",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx172192-W7P5xEUaxF3y.jpg",
@@ -273,32 +273,11 @@
     "source": "RockinChaos/AniSchedule"
   },
   {
-    "mediaId": 207674,
-    "idMal": 63468,
-    "title": "KAMUI ---He's behind you",
-    "episodeNumber": 12,
-    "episodeDate": "2026-12-03T02:30:00Z",
-    "totalEpisodes": 12,
-    "format": "TV_SHORT",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx207674-BT8lFAwH1WrL.jpg",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "confirmed",
-    "projected": false,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "RockinChaos/AniSchedule"
-  },
-  {
     "mediaId": 206166,
     "idMal": 63310,
     "title": "Ingoku Danchi:Deviant's Apartment Complex",
-    "episodeNumber": 4,
-    "episodeDate": "2026-12-03T04:00:00Z",
+    "episodeNumber": 5,
+    "episodeDate": "2026-12-10T04:00:00Z",
     "totalEpisodes": 12,
     "format": "TV_SHORT",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx206166-xTJ9h6RmMCKR.jpg",
@@ -318,8 +297,8 @@
     "mediaId": 206401,
     "idMal": 63337,
     "title": "FX Fighter Kurumi-chan",
-    "episodeNumber": 10,
-    "episodeDate": "2026-12-03T12:30:00Z",
+    "episodeNumber": 11,
+    "episodeDate": "2026-12-10T12:30:00Z",
     "totalEpisodes": 12,
     "format": "TV",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx206401-8cAebkI0i8BA.png",
@@ -339,8 +318,8 @@
     "mediaId": 213805,
     "idMal": 64534,
     "title": "The Ramparts of Ice Season 2",
-    "episodeNumber": 10,
-    "episodeDate": "2026-12-03T15:30:00Z",
+    "episodeNumber": 11,
+    "episodeDate": "2026-12-10T15:30:00Z",
     "totalEpisodes": 13,
     "format": "TV",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213805-Nokui3uWlIlw.png",
@@ -360,8 +339,8 @@
     "mediaId": 206814,
     "idMal": 63367,
     "title": "Dragon Ball Super: Beerus",
-    "episodeNumber": 4,
-    "episodeDate": "2026-12-03T16:00:00Z",
+    "episodeNumber": 5,
+    "episodeDate": "2026-12-10T16:00:00Z",
     "totalEpisodes": null,
     "format": "TV",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx206814-PVVzRbf1IQpe.jpg",
@@ -382,13 +361,13 @@
     "idMal": 59741,
     "title": "The Exiled Heavy Knight Knows How to Game the System",
     "episodeNumber": 21,
-    "episodeDate": "2026-12-03T16:00:00Z",
+    "episodeDate": "2026-12-10T16:00:00Z",
     "totalEpisodes": 26,
     "format": "TV",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx180136-gtMTCRlOD4OE.jpg",
     "delayed": false,
     "delayedIndefinitely": false,
-    "delayedText": "Delayed",
+    "delayedText": null,
     "verified": true,
     "dateType": "confirmed",
     "projected": false,
@@ -403,13 +382,13 @@
     "idMal": 64254,
     "title": "The Iceblade Sorcerer Shall Rule the World II",
     "episodeNumber": 7,
-    "episodeDate": "2026-12-03T17:00:00Z",
+    "episodeDate": "2026-12-10T17:00:00Z",
     "totalEpisodes": 12,
     "format": "TV",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx212503-sXBpRZr96c4e.jpg",
     "delayed": false,
     "delayedIndefinitely": false,
-    "delayedText": "Delayed",
+    "delayedText": null,
     "verified": true,
     "dateType": "confirmed",
     "projected": false,
@@ -423,8 +402,8 @@
     "mediaId": 216895,
     "idMal": 65009,
     "title": "Welsh & Shedar",
-    "episodeNumber": 6,
-    "episodeDate": "2026-12-03T19:00:00Z",
+    "episodeNumber": 7,
+    "episodeDate": "2026-12-10T19:00:00Z",
     "totalEpisodes": 12,
     "format": "TV",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx216895-Ofx4FSKFa4CQ.jpg",
@@ -441,32 +420,11 @@
     "source": "RockinChaos/AniSchedule"
   },
   {
-    "mediaId": 210482,
-    "idMal": 61469,
-    "title": "STEEL BALL RUN JoJo's Bizarre Adventure 2nd - 3rd STAGE",
-    "episodeNumber": 11,
-    "episodeDate": "2026-12-04T08:00:00Z",
-    "totalEpisodes": 11,
-    "format": "ONA",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx210482-P1VNKbqdJ6Zj.jpg",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "confirmed",
-    "projected": false,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "RockinChaos/AniSchedule"
-  },
-  {
     "mediaId": 203275,
     "idMal": 63045,
     "title": "Devils' Crest",
-    "episodeNumber": 6,
-    "episodeDate": "2026-12-04T12:00:00Z",
+    "episodeNumber": 7,
+    "episodeDate": "2026-12-11T12:00:00Z",
     "totalEpisodes": null,
     "format": "ONA",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b203275-YyNHygkzIjMC.jpg",
@@ -486,8 +444,8 @@
     "mediaId": 195516,
     "idMal": 61987,
     "title": "The Apothecary Diaries Season 3",
-    "episodeNumber": 7,
-    "episodeDate": "2026-12-04T15:00:00Z",
+    "episodeNumber": 8,
+    "episodeDate": "2026-12-11T15:00:00Z",
     "totalEpisodes": 12,
     "format": "TV",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx195516-MJpUZlOberqH.jpg",
@@ -507,8 +465,8 @@
     "mediaId": 205909,
     "idMal": 63293,
     "title": "Firefly Wedding",
-    "episodeNumber": 6,
-    "episodeDate": "2026-12-04T16:00:00Z",
+    "episodeNumber": 7,
+    "episodeDate": "2026-12-11T16:00:00Z",
     "totalEpisodes": 12,
     "format": "TV",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx205909-DM0fAzNQulod.jpg",
@@ -528,8 +486,8 @@
     "mediaId": 178083,
     "idMal": 59088,
     "title": "Tokyo Revengers: War of the Three Titans Arc",
-    "episodeNumber": 10,
-    "episodeDate": "2026-12-04T17:00:00Z",
+    "episodeNumber": 11,
+    "episodeDate": "2026-12-11T17:00:00Z",
     "totalEpisodes": 13,
     "format": "TV",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx178083-bg7pg6TCHwtG.jpg",
@@ -549,8 +507,8 @@
     "mediaId": 183231,
     "idMal": 60153,
     "title": "RILAKKUMA",
-    "episodeNumber": 35,
-    "episodeDate": "2026-12-05T02:00:00Z",
+    "episodeNumber": 36,
+    "episodeDate": "2026-12-12T02:00:00Z",
     "totalEpisodes": null,
     "format": "TV_SHORT",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b183231-z7SgjmXZBcoX.png",
@@ -570,8 +528,8 @@
     "mediaId": 187331,
     "idMal": 61142,
     "title": "Hands off: Sawaranaide Kotesashi-kun!",
-    "episodeNumber": 2,
-    "episodeDate": "2026-12-05T02:00:00Z",
+    "episodeNumber": 3,
+    "episodeDate": "2026-12-12T02:00:00Z",
     "totalEpisodes": 12,
     "format": "TV_SHORT",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx187331-ylRHyvJIVPeO.jpg",
@@ -591,8 +549,8 @@
     "mediaId": 199007,
     "idMal": 62524,
     "title": "#I'm Looking For a Zombie",
-    "episodeNumber": 9,
-    "episodeDate": "2026-12-05T15:00:00Z",
+    "episodeNumber": 10,
+    "episodeDate": "2026-12-12T15:00:00Z",
     "totalEpisodes": 12,
     "format": "TV",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx199007-8R1HsnflnHJE.jpg",
@@ -612,8 +570,8 @@
     "mediaId": 195604,
     "idMal": 61967,
     "title": "Black Clover Season 2",
-    "episodeNumber": 8,
-    "episodeDate": "2026-12-05T15:00:00Z",
+    "episodeNumber": 9,
+    "episodeDate": "2026-12-12T15:00:00Z",
     "totalEpisodes": null,
     "format": "TV",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx195604-tSZcfKbVqSEG.jpg",
@@ -633,14 +591,14 @@
     "mediaId": 212799,
     "idMal": 64326,
     "title": "The Seven Knights of the Marronnier Kingdom",
-    "episodeNumber": 10,
-    "episodeDate": "2026-12-05T15:00:00Z",
+    "episodeNumber": 11,
+    "episodeDate": "2026-12-12T15:00:00Z",
     "totalEpisodes": 20,
     "format": "TV",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx212799-n7WDdic7IL1z.png",
     "delayed": false,
     "delayedIndefinitely": false,
-    "delayedText": null,
+    "delayedText": "Delayed",
     "verified": true,
     "dateType": "confirmed",
     "projected": false,
@@ -654,8 +612,8 @@
     "mediaId": 169581,
     "idMal": 56733,
     "title": "Magical Explorer",
-    "episodeNumber": 11,
-    "episodeDate": "2026-12-05T16:30:00Z",
+    "episodeNumber": 12,
+    "episodeDate": "2026-12-12T16:30:00Z",
     "totalEpisodes": 13,
     "format": "ONA",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx169581-UlAviVH36Hxi.png",
@@ -675,8 +633,8 @@
     "mediaId": 209872,
     "idMal": 63801,
     "title": "Ranma1/2 (2024) Season 3",
-    "episodeNumber": 10,
-    "episodeDate": "2026-12-05T17:00:00Z",
+    "episodeNumber": 11,
+    "episodeDate": "2026-12-12T17:00:00Z",
     "totalEpisodes": 12,
     "format": "TV",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx209872-RBeVPqwejHFp.jpg",
@@ -696,8 +654,8 @@
     "mediaId": 203473,
     "idMal": 63053,
     "title": "HORROR COLLECTOR",
-    "episodeNumber": 7,
-    "episodeDate": "2026-12-05T17:15:00Z",
+    "episodeNumber": 8,
+    "episodeDate": "2026-12-12T17:15:00Z",
     "totalEpisodes": 12,
     "format": "TV",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b203473-pzyaqV432Qko.jpg",
@@ -717,8 +675,8 @@
     "mediaId": 191656,
     "idMal": 61578,
     "title": "Even the Student Council Has Its Holes!",
-    "episodeNumber": 6,
-    "episodeDate": "2026-12-05T18:00:00Z",
+    "episodeNumber": 7,
+    "episodeDate": "2026-12-12T18:00:00Z",
     "totalEpisodes": 12,
     "format": "TV",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx191656-xFHtxM8SUTdU.png",
@@ -738,8 +696,8 @@
     "mediaId": 189123,
     "idMal": 61323,
     "title": "Blue Box Season 2",
-    "episodeNumber": 9,
-    "episodeDate": "2026-12-06T08:00:00Z",
+    "episodeNumber": 10,
+    "episodeDate": "2026-12-13T08:00:00Z",
     "totalEpisodes": 12,
     "format": "TV",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx189123-0secXELIhkIW.jpg",
@@ -759,8 +717,8 @@
     "mediaId": 191788,
     "idMal": 61603,
     "title": "Aoashi Season 2",
-    "episodeNumber": 7,
-    "episodeDate": "2026-12-06T09:00:00Z",
+    "episodeNumber": 8,
+    "episodeDate": "2026-12-13T09:00:00Z",
     "totalEpisodes": 24,
     "format": "TV",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx191788-XC6F24LdX6a4.jpg",
@@ -780,8 +738,8 @@
     "mediaId": 186541,
     "idMal": 60948,
     "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-    "episodeNumber": 10,
-    "episodeDate": "2026-12-06T14:00:00Z",
+    "episodeNumber": 11,
+    "episodeDate": "2026-12-13T14:00:00Z",
     "totalEpisodes": 13,
     "format": "TV",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx186541-caYpLsLmbCh7.jpg",
@@ -801,8 +759,8 @@
     "mediaId": 212888,
     "idMal": 64340,
     "title": "Overgeared",
-    "episodeNumber": 11,
-    "episodeDate": "2026-12-06T14:30:00Z",
+    "episodeNumber": 12,
+    "episodeDate": "2026-12-13T14:30:00Z",
     "totalEpisodes": 12,
     "format": "ONA",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx212888-NhyvqPt5aIuJ.jpg",
@@ -822,8 +780,8 @@
     "mediaId": 205896,
     "idMal": 63292,
     "title": "Full Clearing Another World under a Goddess with Zero Believers",
-    "episodeNumber": 6,
-    "episodeDate": "2026-12-06T14:30:00Z",
+    "episodeNumber": 8,
+    "episodeDate": "2026-12-13T14:30:00Z",
     "totalEpisodes": 12,
     "format": "TV",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx205896-ElrV8oVAsuax.jpg",
@@ -833,41 +791,18 @@
     "verified": true,
     "dateType": "confirmed",
     "projected": false,
-    "batchRelease": true,
-    "batchStartEpisode": 6,
-    "batchEndEpisode": 7,
-    "episodeRangeLabel": "6–7",
-    "source": "RockinChaos/AniSchedule",
-    "batchMember": true
-  },
-  {
-    "mediaId": 205896,
-    "idMal": 63292,
-    "title": "Full Clearing Another World under a Goddess with Zero Believers",
-    "episodeNumber": 7,
-    "episodeDate": "2026-12-06T14:30:00Z",
-    "totalEpisodes": 12,
-    "format": "TV",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx205896-ElrV8oVAsuax.jpg",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "confirmed",
-    "projected": false,
-    "batchRelease": true,
-    "batchStartEpisode": 6,
-    "batchEndEpisode": 7,
-    "episodeRangeLabel": "6–7",
-    "source": "RockinChaos/AniSchedule",
-    "batchMember": true
+    "batchRelease": false,
+    "batchStartEpisode": null,
+    "batchEndEpisode": null,
+    "episodeRangeLabel": null,
+    "source": "RockinChaos/AniSchedule"
   },
   {
     "mediaId": 209499,
     "idMal": 63751,
     "title": "TANK CHAIR",
-    "episodeNumber": 10,
-    "episodeDate": "2026-12-06T14:30:00Z",
+    "episodeNumber": 11,
+    "episodeDate": "2026-12-13T14:30:00Z",
     "totalEpisodes": 12,
     "format": "TV",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx209499-S0sWFrCpft85.jpg",
@@ -887,8 +822,8 @@
     "mediaId": 185756,
     "idMal": 60601,
     "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
-    "episodeNumber": 9,
-    "episodeDate": "2026-12-06T15:00:00Z",
+    "episodeNumber": 10,
+    "episodeDate": "2026-12-13T15:00:00Z",
     "totalEpisodes": 12,
     "format": "TV",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx185756-xPCl0RyQ7fXD.jpg",
@@ -905,97 +840,11 @@
     "source": "RockinChaos/AniSchedule"
   },
   {
-    "mediaId": 206774,
-    "idMal": 63381,
-    "title": "Now That I Can Control Reality With A Mouse Cursor, I'm Gonna Click Away On The Girls!",
-    "episodeNumber": 8,
-    "episodeDate": "2026-12-06T16:00:00Z",
-    "totalEpisodes": 8,
-    "format": "TV_SHORT",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx206774-gXVdrySlLY6y.jpg",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "confirmed",
-    "projected": false,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "RockinChaos/AniSchedule"
-  },
-  {
-    "mediaId": 212667,
-    "idMal": 64298,
-    "title": "The Lonely Snow Widow and the Cursed Ring",
-    "episodeNumber": 8,
-    "episodeDate": "2026-12-06T16:05:00Z",
-    "totalEpisodes": 8,
-    "format": "ONA",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx212667-8g5ktyrx34Yl.jpg",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "confirmed",
-    "projected": false,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "RockinChaos/AniSchedule"
-  },
-  {
-    "mediaId": 140842,
-    "idMal": 50250,
-    "title": "Chiikawa",
-    "episodeNumber": 29,
-    "episodeDate": "2026-12-06T17:00:00Z",
-    "totalEpisodes": null,
-    "format": "TV_SHORT",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx140842-T0geOCa3zS0A.jpg",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "confirmed",
-    "projected": false,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "RockinChaos/AniSchedule"
-  },
-  {
-    "mediaId": 196974,
-    "idMal": 62171,
-    "title": "The Classroom of the Black Cat and a Witch",
-    "episodeNumber": 4,
-    "episodeDate": "2026-12-08T16:00:00.000Z",
-    "totalEpisodes": 24,
-    "format": "TV",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx196974-mZk1uyrx0XNx.png",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "projected",
-    "projected": true,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "SeaDub/projection",
-    "projectionBaseEpisode": 3,
-    "projectionBaseDate": "2026-12-01T16:00:00Z"
-  },
-  {
     "mediaId": 207329,
     "idMal": 63431,
     "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-    "episodeNumber": 10,
-    "episodeDate": "2026-12-08T16:40:00.000Z",
+    "episodeNumber": 11,
+    "episodeDate": "2026-12-15T15:30:00.000Z",
     "totalEpisodes": 12,
     "format": "TV",
     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b207329-6VPeZIDfF4Sr.png",
@@ -1010,675 +859,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 9,
-    "projectionBaseDate": "2026-12-01T16:40:00Z"
-  },
-  {
-    "mediaId": 176314,
-    "idMal": 58518,
-    "title": "Sasaki and Peeps Season 2",
-    "episodeNumber": 8,
-    "episodeDate": "2026-12-09T13:00:00.000Z",
-    "totalEpisodes": 12,
-    "format": "TV",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx176314-lpvca6vjmkeO.jpg",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "projected",
-    "projected": true,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "SeaDub/projection",
-    "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-02T13:00:00Z"
-  },
-  {
-    "mediaId": 211778,
-    "idMal": 64084,
-    "title": "The World's Strongest Witch",
-    "episodeNumber": 8,
-    "episodeDate": "2026-12-09T13:00:00.000Z",
-    "totalEpisodes": 12,
-    "format": "TV",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx211778-0MXK5HqVFBYH.jpg",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "projected",
-    "projected": true,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "SeaDub/projection",
-    "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-02T13:00:00Z"
-  },
-  {
-    "mediaId": 152677,
-    "idMal": 52480,
-    "title": "The Detective Is Already Dead Season 2",
-    "episodeNumber": 8,
-    "episodeDate": "2026-12-09T13:30:00.000Z",
-    "totalEpisodes": 13,
-    "format": "TV",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx152677-gtJbgjE94lCN.png",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "projected",
-    "projected": true,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "SeaDub/projection",
-    "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-02T13:30:00Z"
-  },
-  {
-    "mediaId": 199068,
-    "idMal": 62534,
-    "title": "The Prince of Tennis II U-17 WORLD CUP: Final Member Selection Match",
-    "episodeNumber": 9,
-    "episodeDate": "2026-12-09T16:00:00.000Z",
-    "totalEpisodes": 13,
-    "format": "TV",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx199068-2afNaytl50Ko.png",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "projected",
-    "projected": true,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "SeaDub/projection",
-    "projectionBaseEpisode": 8,
-    "projectionBaseDate": "2026-12-02T16:00:00Z"
-  },
-  {
-    "mediaId": 206949,
-    "idMal": 63382,
-    "title": "Nia Liston: The Merciless Maiden",
-    "episodeNumber": 4,
-    "episodeDate": "2026-12-09T17:00:00.000Z",
-    "totalEpisodes": 25,
-    "format": "TV",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx206949-4HYI3YuP0eLI.png",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "projected",
-    "projected": true,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "SeaDub/projection",
-    "projectionBaseEpisode": 3,
-    "projectionBaseDate": "2026-12-02T17:00:00Z"
-  },
-  {
-    "mediaId": 159042,
-    "idMal": 53913,
-    "title": "Reincarnated as a Sword Season 2",
-    "episodeNumber": 8,
-    "episodeDate": "2026-12-09T17:00:00.000Z",
-    "totalEpisodes": 12,
-    "format": "ONA",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx159042-GGFwlDskc5vR.png",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "projected",
-    "projected": true,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "SeaDub/projection",
-    "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-02T17:00:00Z"
-  },
-  {
-    "mediaId": 172192,
-    "idMal": 57612,
-    "title": "A Returner's Magic Should be Special Season 2",
-    "episodeNumber": 10,
-    "episodeDate": "2026-12-09T17:15:00.000Z",
-    "totalEpisodes": 12,
-    "format": "TV",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx172192-W7P5xEUaxF3y.jpg",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "projected",
-    "projected": true,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "SeaDub/projection",
-    "projectionBaseEpisode": 9,
-    "projectionBaseDate": "2026-12-02T17:15:00Z"
-  },
-  {
-    "mediaId": 206166,
-    "idMal": 63310,
-    "title": "Ingoku Danchi:Deviant's Apartment Complex",
-    "episodeNumber": 5,
-    "episodeDate": "2026-12-10T04:00:00.000Z",
-    "totalEpisodes": 12,
-    "format": "TV_SHORT",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx206166-xTJ9h6RmMCKR.jpg",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "projected",
-    "projected": true,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "SeaDub/projection",
-    "projectionBaseEpisode": 4,
-    "projectionBaseDate": "2026-12-03T04:00:00Z"
-  },
-  {
-    "mediaId": 206401,
-    "idMal": 63337,
-    "title": "FX Fighter Kurumi-chan",
-    "episodeNumber": 11,
-    "episodeDate": "2026-12-10T12:30:00.000Z",
-    "totalEpisodes": 12,
-    "format": "TV",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx206401-8cAebkI0i8BA.png",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "projected",
-    "projected": true,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "SeaDub/projection",
     "projectionBaseEpisode": 10,
-    "projectionBaseDate": "2026-12-03T12:30:00Z"
-  },
-  {
-    "mediaId": 213805,
-    "idMal": 64534,
-    "title": "The Ramparts of Ice Season 2",
-    "episodeNumber": 11,
-    "episodeDate": "2026-12-10T15:30:00.000Z",
-    "totalEpisodes": 13,
-    "format": "TV",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213805-Nokui3uWlIlw.png",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "projected",
-    "projected": true,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "SeaDub/projection",
-    "projectionBaseEpisode": 10,
-    "projectionBaseDate": "2026-12-03T15:30:00Z"
-  },
-  {
-    "mediaId": 180136,
-    "idMal": 59741,
-    "title": "The Exiled Heavy Knight Knows How to Game the System",
-    "episodeNumber": 22,
-    "episodeDate": "2026-12-10T16:00:00.000Z",
-    "totalEpisodes": 26,
-    "format": "TV",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx180136-gtMTCRlOD4OE.jpg",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "projected",
-    "projected": true,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "SeaDub/projection",
-    "projectionBaseEpisode": 21,
-    "projectionBaseDate": "2026-12-03T16:00:00Z"
-  },
-  {
-    "mediaId": 212503,
-    "idMal": 64254,
-    "title": "The Iceblade Sorcerer Shall Rule the World II",
-    "episodeNumber": 8,
-    "episodeDate": "2026-12-10T17:00:00.000Z",
-    "totalEpisodes": 12,
-    "format": "TV",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx212503-sXBpRZr96c4e.jpg",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "projected",
-    "projected": true,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "SeaDub/projection",
-    "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-03T17:00:00Z"
-  },
-  {
-    "mediaId": 216895,
-    "idMal": 65009,
-    "title": "Welsh & Shedar",
-    "episodeNumber": 7,
-    "episodeDate": "2026-12-10T19:00:00.000Z",
-    "totalEpisodes": 12,
-    "format": "TV",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx216895-Ofx4FSKFa4CQ.jpg",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "projected",
-    "projected": true,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "SeaDub/projection",
-    "projectionBaseEpisode": 6,
-    "projectionBaseDate": "2026-12-03T19:00:00Z"
-  },
-  {
-    "mediaId": 195516,
-    "idMal": 61987,
-    "title": "The Apothecary Diaries Season 3",
-    "episodeNumber": 8,
-    "episodeDate": "2026-12-11T15:00:00.000Z",
-    "totalEpisodes": 12,
-    "format": "TV",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx195516-MJpUZlOberqH.jpg",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "projected",
-    "projected": true,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "SeaDub/projection",
-    "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-04T15:00:00Z"
-  },
-  {
-    "mediaId": 205909,
-    "idMal": 63293,
-    "title": "Firefly Wedding",
-    "episodeNumber": 7,
-    "episodeDate": "2026-12-11T16:00:00.000Z",
-    "totalEpisodes": 12,
-    "format": "TV",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx205909-DM0fAzNQulod.jpg",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "projected",
-    "projected": true,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "SeaDub/projection",
-    "projectionBaseEpisode": 6,
-    "projectionBaseDate": "2026-12-04T16:00:00Z"
-  },
-  {
-    "mediaId": 178083,
-    "idMal": 59088,
-    "title": "Tokyo Revengers: War of the Three Titans Arc",
-    "episodeNumber": 11,
-    "episodeDate": "2026-12-11T17:00:00.000Z",
-    "totalEpisodes": 13,
-    "format": "TV",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx178083-bg7pg6TCHwtG.jpg",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "projected",
-    "projected": true,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "SeaDub/projection",
-    "projectionBaseEpisode": 10,
-    "projectionBaseDate": "2026-12-04T17:00:00Z"
-  },
-  {
-    "mediaId": 199007,
-    "idMal": 62524,
-    "title": "#I'm Looking For a Zombie",
-    "episodeNumber": 10,
-    "episodeDate": "2026-12-12T15:00:00.000Z",
-    "totalEpisodes": 12,
-    "format": "TV",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx199007-8R1HsnflnHJE.jpg",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "projected",
-    "projected": true,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "SeaDub/projection",
-    "projectionBaseEpisode": 9,
-    "projectionBaseDate": "2026-12-05T15:00:00Z"
-  },
-  {
-    "mediaId": 212799,
-    "idMal": 64326,
-    "title": "The Seven Knights of the Marronnier Kingdom",
-    "episodeNumber": 11,
-    "episodeDate": "2026-12-12T15:00:00.000Z",
-    "totalEpisodes": 20,
-    "format": "TV",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx212799-n7WDdic7IL1z.png",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "projected",
-    "projected": true,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "SeaDub/projection",
-    "projectionBaseEpisode": 10,
-    "projectionBaseDate": "2026-12-05T15:00:00Z"
-  },
-  {
-    "mediaId": 169581,
-    "idMal": 56733,
-    "title": "Magical Explorer",
-    "episodeNumber": 12,
-    "episodeDate": "2026-12-12T16:30:00.000Z",
-    "totalEpisodes": 13,
-    "format": "ONA",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx169581-UlAviVH36Hxi.png",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "projected",
-    "projected": true,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "SeaDub/projection",
-    "projectionBaseEpisode": 11,
-    "projectionBaseDate": "2026-12-05T16:30:00Z"
-  },
-  {
-    "mediaId": 209872,
-    "idMal": 63801,
-    "title": "Ranma1/2 (2024) Season 3",
-    "episodeNumber": 11,
-    "episodeDate": "2026-12-12T17:00:00.000Z",
-    "totalEpisodes": 12,
-    "format": "TV",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx209872-RBeVPqwejHFp.jpg",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "projected",
-    "projected": true,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "SeaDub/projection",
-    "projectionBaseEpisode": 10,
-    "projectionBaseDate": "2026-12-05T17:00:00Z"
-  },
-  {
-    "mediaId": 203473,
-    "idMal": 63053,
-    "title": "HORROR COLLECTOR",
-    "episodeNumber": 8,
-    "episodeDate": "2026-12-12T17:15:00.000Z",
-    "totalEpisodes": 12,
-    "format": "TV",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b203473-pzyaqV432Qko.jpg",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "projected",
-    "projected": true,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "SeaDub/projection",
-    "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-05T17:15:00Z"
-  },
-  {
-    "mediaId": 191656,
-    "idMal": 61578,
-    "title": "Even the Student Council Has Its Holes!",
-    "episodeNumber": 7,
-    "episodeDate": "2026-12-12T18:00:00.000Z",
-    "totalEpisodes": 12,
-    "format": "TV",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx191656-xFHtxM8SUTdU.png",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "projected",
-    "projected": true,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "SeaDub/projection",
-    "projectionBaseEpisode": 6,
-    "projectionBaseDate": "2026-12-05T18:00:00Z"
-  },
-  {
-    "mediaId": 189123,
-    "idMal": 61323,
-    "title": "Blue Box Season 2",
-    "episodeNumber": 10,
-    "episodeDate": "2026-12-13T08:00:00.000Z",
-    "totalEpisodes": 12,
-    "format": "TV",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx189123-0secXELIhkIW.jpg",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "projected",
-    "projected": true,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "SeaDub/projection",
-    "projectionBaseEpisode": 9,
-    "projectionBaseDate": "2026-12-06T08:00:00Z"
-  },
-  {
-    "mediaId": 191788,
-    "idMal": 61603,
-    "title": "Aoashi Season 2",
-    "episodeNumber": 8,
-    "episodeDate": "2026-12-13T09:00:00.000Z",
-    "totalEpisodes": 24,
-    "format": "TV",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx191788-XC6F24LdX6a4.jpg",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "projected",
-    "projected": true,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "SeaDub/projection",
-    "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-06T09:00:00Z"
-  },
-  {
-    "mediaId": 186541,
-    "idMal": 60948,
-    "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
-    "episodeNumber": 11,
-    "episodeDate": "2026-12-13T14:00:00.000Z",
-    "totalEpisodes": 13,
-    "format": "TV",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx186541-caYpLsLmbCh7.jpg",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "projected",
-    "projected": true,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "SeaDub/projection",
-    "projectionBaseEpisode": 10,
-    "projectionBaseDate": "2026-12-06T14:00:00Z"
-  },
-  {
-    "mediaId": 212888,
-    "idMal": 64340,
-    "title": "Overgeared",
-    "episodeNumber": 12,
-    "episodeDate": "2026-12-13T14:30:00.000Z",
-    "totalEpisodes": 12,
-    "format": "ONA",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx212888-NhyvqPt5aIuJ.jpg",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "projected",
-    "projected": true,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "SeaDub/projection",
-    "projectionBaseEpisode": 11,
-    "projectionBaseDate": "2026-12-06T14:30:00Z"
-  },
-  {
-    "mediaId": 205896,
-    "idMal": 63292,
-    "title": "Full Clearing Another World under a Goddess with Zero Believers",
-    "episodeNumber": 8,
-    "episodeDate": "2026-12-13T14:30:00.000Z",
-    "totalEpisodes": 12,
-    "format": "TV",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx205896-ElrV8oVAsuax.jpg",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "projected",
-    "projected": true,
-    "batchRelease": true,
-    "batchStartEpisode": 6,
-    "batchEndEpisode": 7,
-    "episodeRangeLabel": "6–7",
-    "source": "SeaDub/projection",
-    "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-06T14:30:00Z"
-  },
-  {
-    "mediaId": 209499,
-    "idMal": 63751,
-    "title": "TANK CHAIR",
-    "episodeNumber": 11,
-    "episodeDate": "2026-12-13T14:30:00.000Z",
-    "totalEpisodes": 12,
-    "format": "TV",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx209499-S0sWFrCpft85.jpg",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "projected",
-    "projected": true,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "SeaDub/projection",
-    "projectionBaseEpisode": 10,
-    "projectionBaseDate": "2026-12-06T14:30:00Z"
-  },
-  {
-    "mediaId": 185756,
-    "idMal": 60601,
-    "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
-    "episodeNumber": 10,
-    "episodeDate": "2026-12-13T15:00:00.000Z",
-    "totalEpisodes": 12,
-    "format": "TV",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx185756-xPCl0RyQ7fXD.jpg",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "projected",
-    "projected": true,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "SeaDub/projection",
-    "projectionBaseEpisode": 9,
-    "projectionBaseDate": "2026-12-06T15:00:00Z"
+    "projectionBaseDate": "2026-12-08T15:30:00Z"
   },
   {
     "mediaId": 196974,
@@ -1700,37 +882,14 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 3,
-    "projectionBaseDate": "2026-12-01T16:00:00Z"
-  },
-  {
-    "mediaId": 207329,
-    "idMal": 63431,
-    "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-    "episodeNumber": 11,
-    "episodeDate": "2026-12-15T16:40:00.000Z",
-    "totalEpisodes": 12,
-    "format": "TV",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b207329-6VPeZIDfF4Sr.png",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "projected",
-    "projected": true,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "SeaDub/projection",
-    "projectionBaseEpisode": 9,
-    "projectionBaseDate": "2026-12-01T16:40:00Z"
+    "projectionBaseEpisode": 4,
+    "projectionBaseDate": "2026-12-08T16:00:00Z"
   },
   {
     "mediaId": 176314,
     "idMal": 58518,
     "title": "Sasaki and Peeps Season 2",
-    "episodeNumber": 9,
+    "episodeNumber": 8,
     "episodeDate": "2026-12-16T13:00:00.000Z",
     "totalEpisodes": 12,
     "format": "TV",
@@ -1747,13 +906,13 @@
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
     "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-02T13:00:00Z"
+    "projectionBaseDate": "2026-12-09T13:00:00Z"
   },
   {
     "mediaId": 211778,
     "idMal": 64084,
     "title": "The World's Strongest Witch",
-    "episodeNumber": 9,
+    "episodeNumber": 8,
     "episodeDate": "2026-12-16T13:00:00.000Z",
     "totalEpisodes": 12,
     "format": "TV",
@@ -1770,13 +929,13 @@
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
     "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-02T13:00:00Z"
+    "projectionBaseDate": "2026-12-09T13:00:00Z"
   },
   {
     "mediaId": 152677,
     "idMal": 52480,
     "title": "The Detective Is Already Dead Season 2",
-    "episodeNumber": 9,
+    "episodeNumber": 8,
     "episodeDate": "2026-12-16T13:30:00.000Z",
     "totalEpisodes": 13,
     "format": "TV",
@@ -1793,13 +952,13 @@
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
     "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-02T13:30:00Z"
+    "projectionBaseDate": "2026-12-09T13:30:00Z"
   },
   {
     "mediaId": 199068,
     "idMal": 62534,
     "title": "The Prince of Tennis II U-17 WORLD CUP: Final Member Selection Match",
-    "episodeNumber": 10,
+    "episodeNumber": 9,
     "episodeDate": "2026-12-16T16:00:00.000Z",
     "totalEpisodes": 13,
     "format": "TV",
@@ -1816,7 +975,7 @@
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
     "projectionBaseEpisode": 8,
-    "projectionBaseDate": "2026-12-02T16:00:00Z"
+    "projectionBaseDate": "2026-12-09T16:00:00Z"
   },
   {
     "mediaId": 199594,
@@ -1859,8 +1018,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 3,
-    "projectionBaseDate": "2026-12-02T17:00:00Z"
+    "projectionBaseEpisode": 4,
+    "projectionBaseDate": "2026-12-09T17:00:00Z"
   },
   {
     "mediaId": 159042,
@@ -1882,8 +1041,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-02T17:00:00Z"
+    "projectionBaseEpisode": 8,
+    "projectionBaseDate": "2026-12-09T17:00:00Z"
   },
   {
     "mediaId": 172192,
@@ -1905,8 +1064,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 9,
-    "projectionBaseDate": "2026-12-02T17:15:00Z"
+    "projectionBaseEpisode": 10,
+    "projectionBaseDate": "2026-12-09T17:15:00Z"
   },
   {
     "mediaId": 206166,
@@ -1928,8 +1087,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 4,
-    "projectionBaseDate": "2026-12-03T04:00:00Z"
+    "projectionBaseEpisode": 5,
+    "projectionBaseDate": "2026-12-10T04:00:00Z"
   },
   {
     "mediaId": 206401,
@@ -1951,8 +1110,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 10,
-    "projectionBaseDate": "2026-12-03T12:30:00Z"
+    "projectionBaseEpisode": 11,
+    "projectionBaseDate": "2026-12-10T12:30:00Z"
   },
   {
     "mediaId": 213805,
@@ -1974,14 +1133,14 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 10,
-    "projectionBaseDate": "2026-12-03T15:30:00Z"
+    "projectionBaseEpisode": 11,
+    "projectionBaseDate": "2026-12-10T15:30:00Z"
   },
   {
     "mediaId": 180136,
     "idMal": 59741,
     "title": "The Exiled Heavy Knight Knows How to Game the System",
-    "episodeNumber": 23,
+    "episodeNumber": 22,
     "episodeDate": "2026-12-17T16:00:00.000Z",
     "totalEpisodes": 26,
     "format": "TV",
@@ -1998,13 +1157,13 @@
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
     "projectionBaseEpisode": 21,
-    "projectionBaseDate": "2026-12-03T16:00:00Z"
+    "projectionBaseDate": "2026-12-10T16:00:00Z"
   },
   {
     "mediaId": 212503,
     "idMal": 64254,
     "title": "The Iceblade Sorcerer Shall Rule the World II",
-    "episodeNumber": 9,
+    "episodeNumber": 8,
     "episodeDate": "2026-12-17T17:00:00.000Z",
     "totalEpisodes": 12,
     "format": "TV",
@@ -2021,7 +1180,7 @@
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
     "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-03T17:00:00Z"
+    "projectionBaseDate": "2026-12-10T17:00:00Z"
   },
   {
     "mediaId": 216895,
@@ -2043,8 +1202,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 6,
-    "projectionBaseDate": "2026-12-03T19:00:00Z"
+    "projectionBaseEpisode": 7,
+    "projectionBaseDate": "2026-12-10T19:00:00Z"
   },
   {
     "mediaId": 195516,
@@ -2066,8 +1225,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-04T15:00:00Z"
+    "projectionBaseEpisode": 8,
+    "projectionBaseDate": "2026-12-11T15:00:00Z"
   },
   {
     "mediaId": 205909,
@@ -2089,8 +1248,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 6,
-    "projectionBaseDate": "2026-12-04T16:00:00Z"
+    "projectionBaseEpisode": 7,
+    "projectionBaseDate": "2026-12-11T16:00:00Z"
   },
   {
     "mediaId": 178083,
@@ -2112,8 +1271,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 10,
-    "projectionBaseDate": "2026-12-04T17:00:00Z"
+    "projectionBaseEpisode": 11,
+    "projectionBaseDate": "2026-12-11T17:00:00Z"
   },
   {
     "mediaId": 199007,
@@ -2135,8 +1294,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 9,
-    "projectionBaseDate": "2026-12-05T15:00:00Z"
+    "projectionBaseEpisode": 10,
+    "projectionBaseDate": "2026-12-12T15:00:00Z"
   },
   {
     "mediaId": 212799,
@@ -2158,8 +1317,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 10,
-    "projectionBaseDate": "2026-12-05T15:00:00Z"
+    "projectionBaseEpisode": 11,
+    "projectionBaseDate": "2026-12-12T15:00:00Z"
   },
   {
     "mediaId": 169581,
@@ -2181,8 +1340,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 11,
-    "projectionBaseDate": "2026-12-05T16:30:00Z"
+    "projectionBaseEpisode": 12,
+    "projectionBaseDate": "2026-12-12T16:30:00Z"
   },
   {
     "mediaId": 209872,
@@ -2204,8 +1363,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 10,
-    "projectionBaseDate": "2026-12-05T17:00:00Z"
+    "projectionBaseEpisode": 11,
+    "projectionBaseDate": "2026-12-12T17:00:00Z"
   },
   {
     "mediaId": 203473,
@@ -2227,8 +1386,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-05T17:15:00Z"
+    "projectionBaseEpisode": 8,
+    "projectionBaseDate": "2026-12-12T17:15:00Z"
   },
   {
     "mediaId": 191656,
@@ -2250,8 +1409,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 6,
-    "projectionBaseDate": "2026-12-05T18:00:00Z"
+    "projectionBaseEpisode": 7,
+    "projectionBaseDate": "2026-12-12T18:00:00Z"
   },
   {
     "mediaId": 189123,
@@ -2273,8 +1432,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 9,
-    "projectionBaseDate": "2026-12-06T08:00:00Z"
+    "projectionBaseEpisode": 10,
+    "projectionBaseDate": "2026-12-13T08:00:00Z"
   },
   {
     "mediaId": 191788,
@@ -2296,8 +1455,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-06T09:00:00Z"
+    "projectionBaseEpisode": 8,
+    "projectionBaseDate": "2026-12-13T09:00:00Z"
   },
   {
     "mediaId": 186541,
@@ -2319,8 +1478,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 10,
-    "projectionBaseDate": "2026-12-06T14:00:00Z"
+    "projectionBaseEpisode": 11,
+    "projectionBaseDate": "2026-12-13T14:00:00Z"
   },
   {
     "mediaId": 205896,
@@ -2337,13 +1496,13 @@
     "verified": true,
     "dateType": "projected",
     "projected": true,
-    "batchRelease": true,
-    "batchStartEpisode": 6,
-    "batchEndEpisode": 7,
-    "episodeRangeLabel": "6–7",
+    "batchRelease": false,
+    "batchStartEpisode": null,
+    "batchEndEpisode": null,
+    "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-06T14:30:00Z"
+    "projectionBaseEpisode": 8,
+    "projectionBaseDate": "2026-12-13T14:30:00Z"
   },
   {
     "mediaId": 209499,
@@ -2365,8 +1524,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 10,
-    "projectionBaseDate": "2026-12-06T14:30:00Z"
+    "projectionBaseEpisode": 11,
+    "projectionBaseDate": "2026-12-13T14:30:00Z"
   },
   {
     "mediaId": 185756,
@@ -2388,8 +1547,31 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 9,
-    "projectionBaseDate": "2026-12-06T15:00:00Z"
+    "projectionBaseEpisode": 10,
+    "projectionBaseDate": "2026-12-13T15:00:00Z"
+  },
+  {
+    "mediaId": 207329,
+    "idMal": 63431,
+    "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+    "episodeNumber": 12,
+    "episodeDate": "2026-12-22T15:30:00.000Z",
+    "totalEpisodes": 12,
+    "format": "TV",
+    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b207329-6VPeZIDfF4Sr.png",
+    "delayed": false,
+    "delayedIndefinitely": false,
+    "delayedText": null,
+    "verified": true,
+    "dateType": "projected",
+    "projected": true,
+    "batchRelease": false,
+    "batchStartEpisode": null,
+    "batchEndEpisode": null,
+    "episodeRangeLabel": null,
+    "source": "SeaDub/projection",
+    "projectionBaseEpisode": 10,
+    "projectionBaseDate": "2026-12-08T15:30:00Z"
   },
   {
     "mediaId": 196974,
@@ -2411,31 +1593,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 3,
-    "projectionBaseDate": "2026-12-01T16:00:00Z"
-  },
-  {
-    "mediaId": 207329,
-    "idMal": 63431,
-    "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-    "episodeNumber": 12,
-    "episodeDate": "2026-12-22T16:40:00.000Z",
-    "totalEpisodes": 12,
-    "format": "TV",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b207329-6VPeZIDfF4Sr.png",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "projected",
-    "projected": true,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "SeaDub/projection",
-    "projectionBaseEpisode": 9,
-    "projectionBaseDate": "2026-12-01T16:40:00Z"
+    "projectionBaseEpisode": 4,
+    "projectionBaseDate": "2026-12-08T16:00:00Z"
   },
   {
     "mediaId": 202282,
@@ -2462,7 +1621,7 @@
     "mediaId": 176314,
     "idMal": 58518,
     "title": "Sasaki and Peeps Season 2",
-    "episodeNumber": 10,
+    "episodeNumber": 9,
     "episodeDate": "2026-12-23T13:00:00.000Z",
     "totalEpisodes": 12,
     "format": "TV",
@@ -2479,13 +1638,13 @@
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
     "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-02T13:00:00Z"
+    "projectionBaseDate": "2026-12-09T13:00:00Z"
   },
   {
     "mediaId": 211778,
     "idMal": 64084,
     "title": "The World's Strongest Witch",
-    "episodeNumber": 10,
+    "episodeNumber": 9,
     "episodeDate": "2026-12-23T13:00:00.000Z",
     "totalEpisodes": 12,
     "format": "TV",
@@ -2502,13 +1661,13 @@
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
     "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-02T13:00:00Z"
+    "projectionBaseDate": "2026-12-09T13:00:00Z"
   },
   {
     "mediaId": 152677,
     "idMal": 52480,
     "title": "The Detective Is Already Dead Season 2",
-    "episodeNumber": 10,
+    "episodeNumber": 9,
     "episodeDate": "2026-12-23T13:30:00.000Z",
     "totalEpisodes": 13,
     "format": "TV",
@@ -2525,13 +1684,13 @@
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
     "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-02T13:30:00Z"
+    "projectionBaseDate": "2026-12-09T13:30:00Z"
   },
   {
     "mediaId": 199068,
     "idMal": 62534,
     "title": "The Prince of Tennis II U-17 WORLD CUP: Final Member Selection Match",
-    "episodeNumber": 11,
+    "episodeNumber": 10,
     "episodeDate": "2026-12-23T16:00:00.000Z",
     "totalEpisodes": 13,
     "format": "TV",
@@ -2548,7 +1707,7 @@
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
     "projectionBaseEpisode": 8,
-    "projectionBaseDate": "2026-12-02T16:00:00Z"
+    "projectionBaseDate": "2026-12-09T16:00:00Z"
   },
   {
     "mediaId": 155645,
@@ -2591,8 +1750,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 3,
-    "projectionBaseDate": "2026-12-02T17:00:00Z"
+    "projectionBaseEpisode": 4,
+    "projectionBaseDate": "2026-12-09T17:00:00Z"
   },
   {
     "mediaId": 159042,
@@ -2614,8 +1773,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-02T17:00:00Z"
+    "projectionBaseEpisode": 8,
+    "projectionBaseDate": "2026-12-09T17:00:00Z"
   },
   {
     "mediaId": 172192,
@@ -2637,8 +1796,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 9,
-    "projectionBaseDate": "2026-12-02T17:15:00Z"
+    "projectionBaseEpisode": 10,
+    "projectionBaseDate": "2026-12-09T17:15:00Z"
   },
   {
     "mediaId": 206166,
@@ -2660,8 +1819,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 4,
-    "projectionBaseDate": "2026-12-03T04:00:00Z"
+    "projectionBaseEpisode": 5,
+    "projectionBaseDate": "2026-12-10T04:00:00Z"
   },
   {
     "mediaId": 213805,
@@ -2683,14 +1842,14 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 10,
-    "projectionBaseDate": "2026-12-03T15:30:00Z"
+    "projectionBaseEpisode": 11,
+    "projectionBaseDate": "2026-12-10T15:30:00Z"
   },
   {
     "mediaId": 180136,
     "idMal": 59741,
     "title": "The Exiled Heavy Knight Knows How to Game the System",
-    "episodeNumber": 24,
+    "episodeNumber": 23,
     "episodeDate": "2026-12-24T16:00:00.000Z",
     "totalEpisodes": 26,
     "format": "TV",
@@ -2707,13 +1866,13 @@
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
     "projectionBaseEpisode": 21,
-    "projectionBaseDate": "2026-12-03T16:00:00Z"
+    "projectionBaseDate": "2026-12-10T16:00:00Z"
   },
   {
     "mediaId": 212503,
     "idMal": 64254,
     "title": "The Iceblade Sorcerer Shall Rule the World II",
-    "episodeNumber": 10,
+    "episodeNumber": 9,
     "episodeDate": "2026-12-24T17:00:00.000Z",
     "totalEpisodes": 12,
     "format": "TV",
@@ -2730,7 +1889,7 @@
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
     "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-03T17:00:00Z"
+    "projectionBaseDate": "2026-12-10T17:00:00Z"
   },
   {
     "mediaId": 216895,
@@ -2752,8 +1911,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 6,
-    "projectionBaseDate": "2026-12-03T19:00:00Z"
+    "projectionBaseEpisode": 7,
+    "projectionBaseDate": "2026-12-10T19:00:00Z"
   },
   {
     "mediaId": 195516,
@@ -2775,8 +1934,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-04T15:00:00Z"
+    "projectionBaseEpisode": 8,
+    "projectionBaseDate": "2026-12-11T15:00:00Z"
   },
   {
     "mediaId": 205909,
@@ -2798,8 +1957,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 6,
-    "projectionBaseDate": "2026-12-04T16:00:00Z"
+    "projectionBaseEpisode": 7,
+    "projectionBaseDate": "2026-12-11T16:00:00Z"
   },
   {
     "mediaId": 178083,
@@ -2821,8 +1980,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 10,
-    "projectionBaseDate": "2026-12-04T17:00:00Z"
+    "projectionBaseEpisode": 11,
+    "projectionBaseDate": "2026-12-11T17:00:00Z"
   },
   {
     "mediaId": 199007,
@@ -2844,8 +2003,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 9,
-    "projectionBaseDate": "2026-12-05T15:00:00Z"
+    "projectionBaseEpisode": 10,
+    "projectionBaseDate": "2026-12-12T15:00:00Z"
   },
   {
     "mediaId": 212799,
@@ -2867,8 +2026,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 10,
-    "projectionBaseDate": "2026-12-05T15:00:00Z"
+    "projectionBaseEpisode": 11,
+    "projectionBaseDate": "2026-12-12T15:00:00Z"
   },
   {
     "mediaId": 203473,
@@ -2890,8 +2049,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-05T17:15:00Z"
+    "projectionBaseEpisode": 8,
+    "projectionBaseDate": "2026-12-12T17:15:00Z"
   },
   {
     "mediaId": 191656,
@@ -2913,8 +2072,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 6,
-    "projectionBaseDate": "2026-12-05T18:00:00Z"
+    "projectionBaseEpisode": 7,
+    "projectionBaseDate": "2026-12-12T18:00:00Z"
   },
   {
     "mediaId": 189123,
@@ -2936,8 +2095,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 9,
-    "projectionBaseDate": "2026-12-06T08:00:00Z"
+    "projectionBaseEpisode": 10,
+    "projectionBaseDate": "2026-12-13T08:00:00Z"
   },
   {
     "mediaId": 191788,
@@ -2959,8 +2118,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-06T09:00:00Z"
+    "projectionBaseEpisode": 8,
+    "projectionBaseDate": "2026-12-13T09:00:00Z"
   },
   {
     "mediaId": 186541,
@@ -2982,8 +2141,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 10,
-    "projectionBaseDate": "2026-12-06T14:00:00Z"
+    "projectionBaseEpisode": 11,
+    "projectionBaseDate": "2026-12-13T14:00:00Z"
   },
   {
     "mediaId": 205896,
@@ -3000,13 +2159,13 @@
     "verified": true,
     "dateType": "projected",
     "projected": true,
-    "batchRelease": true,
-    "batchStartEpisode": 6,
-    "batchEndEpisode": 7,
-    "episodeRangeLabel": "6–7",
+    "batchRelease": false,
+    "batchStartEpisode": null,
+    "batchEndEpisode": null,
+    "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-06T14:30:00Z"
+    "projectionBaseEpisode": 8,
+    "projectionBaseDate": "2026-12-13T14:30:00Z"
   },
   {
     "mediaId": 185756,
@@ -3028,8 +2187,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 9,
-    "projectionBaseDate": "2026-12-06T15:00:00Z"
+    "projectionBaseEpisode": 10,
+    "projectionBaseDate": "2026-12-13T15:00:00Z"
   },
   {
     "mediaId": 196974,
@@ -3051,14 +2210,14 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 3,
-    "projectionBaseDate": "2026-12-01T16:00:00Z"
+    "projectionBaseEpisode": 4,
+    "projectionBaseDate": "2026-12-08T16:00:00Z"
   },
   {
     "mediaId": 176314,
     "idMal": 58518,
     "title": "Sasaki and Peeps Season 2",
-    "episodeNumber": 11,
+    "episodeNumber": 10,
     "episodeDate": "2026-12-30T13:00:00.000Z",
     "totalEpisodes": 12,
     "format": "TV",
@@ -3075,13 +2234,13 @@
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
     "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-02T13:00:00Z"
+    "projectionBaseDate": "2026-12-09T13:00:00Z"
   },
   {
     "mediaId": 211778,
     "idMal": 64084,
     "title": "The World's Strongest Witch",
-    "episodeNumber": 11,
+    "episodeNumber": 10,
     "episodeDate": "2026-12-30T13:00:00.000Z",
     "totalEpisodes": 12,
     "format": "TV",
@@ -3098,13 +2257,13 @@
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
     "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-02T13:00:00Z"
+    "projectionBaseDate": "2026-12-09T13:00:00Z"
   },
   {
     "mediaId": 152677,
     "idMal": 52480,
     "title": "The Detective Is Already Dead Season 2",
-    "episodeNumber": 11,
+    "episodeNumber": 10,
     "episodeDate": "2026-12-30T13:30:00.000Z",
     "totalEpisodes": 13,
     "format": "TV",
@@ -3121,13 +2280,13 @@
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
     "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-02T13:30:00Z"
+    "projectionBaseDate": "2026-12-09T13:30:00Z"
   },
   {
     "mediaId": 199068,
     "idMal": 62534,
     "title": "The Prince of Tennis II U-17 WORLD CUP: Final Member Selection Match",
-    "episodeNumber": 12,
+    "episodeNumber": 11,
     "episodeDate": "2026-12-30T16:00:00.000Z",
     "totalEpisodes": 13,
     "format": "TV",
@@ -3144,7 +2303,28 @@
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
     "projectionBaseEpisode": 8,
-    "projectionBaseDate": "2026-12-02T16:00:00Z"
+    "projectionBaseDate": "2026-12-09T16:00:00Z"
+  },
+  {
+    "mediaId": 208025,
+    "idMal": 63509,
+    "title": "I'm Dating a Dark Summoner",
+    "episodeNumber": 1,
+    "episodeDate": "2026-12-30T17:00:00Z",
+    "totalEpisodes": 12,
+    "format": "TV_SHORT",
+    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx208025-JKvqWNr8rz8l.jpg",
+    "delayed": false,
+    "delayedIndefinitely": false,
+    "delayedText": null,
+    "verified": false,
+    "dateType": "confirmed",
+    "projected": false,
+    "batchRelease": false,
+    "batchStartEpisode": null,
+    "batchEndEpisode": null,
+    "episodeRangeLabel": null,
+    "source": "RockinChaos/AniSchedule"
   },
   {
     "mediaId": 206949,
@@ -3166,8 +2346,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 3,
-    "projectionBaseDate": "2026-12-02T17:00:00Z"
+    "projectionBaseEpisode": 4,
+    "projectionBaseDate": "2026-12-09T17:00:00Z"
   },
   {
     "mediaId": 159042,
@@ -3189,8 +2369,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-02T17:00:00Z"
+    "projectionBaseEpisode": 8,
+    "projectionBaseDate": "2026-12-09T17:00:00Z"
   },
   {
     "mediaId": 206166,
@@ -3212,14 +2392,14 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 4,
-    "projectionBaseDate": "2026-12-03T04:00:00Z"
+    "projectionBaseEpisode": 5,
+    "projectionBaseDate": "2026-12-10T04:00:00Z"
   },
   {
     "mediaId": 180136,
     "idMal": 59741,
     "title": "The Exiled Heavy Knight Knows How to Game the System",
-    "episodeNumber": 25,
+    "episodeNumber": 24,
     "episodeDate": "2026-12-31T16:00:00.000Z",
     "totalEpisodes": 26,
     "format": "TV",
@@ -3236,13 +2416,13 @@
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
     "projectionBaseEpisode": 21,
-    "projectionBaseDate": "2026-12-03T16:00:00Z"
+    "projectionBaseDate": "2026-12-10T16:00:00Z"
   },
   {
     "mediaId": 212503,
     "idMal": 64254,
     "title": "The Iceblade Sorcerer Shall Rule the World II",
-    "episodeNumber": 11,
+    "episodeNumber": 10,
     "episodeDate": "2026-12-31T17:00:00.000Z",
     "totalEpisodes": 12,
     "format": "TV",
@@ -3259,7 +2439,7 @@
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
     "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-03T17:00:00Z"
+    "projectionBaseDate": "2026-12-10T17:00:00Z"
   },
   {
     "mediaId": 216895,
@@ -3281,8 +2461,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 6,
-    "projectionBaseDate": "2026-12-03T19:00:00Z"
+    "projectionBaseEpisode": 7,
+    "projectionBaseDate": "2026-12-10T19:00:00Z"
   },
   {
     "mediaId": 195516,
@@ -3304,8 +2484,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-04T15:00:00Z"
+    "projectionBaseEpisode": 8,
+    "projectionBaseDate": "2026-12-11T15:00:00Z"
   },
   {
     "mediaId": 205909,
@@ -3327,8 +2507,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 6,
-    "projectionBaseDate": "2026-12-04T16:00:00Z"
+    "projectionBaseEpisode": 7,
+    "projectionBaseDate": "2026-12-11T16:00:00Z"
   },
   {
     "mediaId": 212799,
@@ -3350,8 +2530,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 10,
-    "projectionBaseDate": "2026-12-05T15:00:00Z"
+    "projectionBaseEpisode": 11,
+    "projectionBaseDate": "2026-12-12T15:00:00Z"
   },
   {
     "mediaId": 203473,
@@ -3373,8 +2553,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-05T17:15:00Z"
+    "projectionBaseEpisode": 8,
+    "projectionBaseDate": "2026-12-12T17:15:00Z"
   },
   {
     "mediaId": 191656,
@@ -3396,8 +2576,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 6,
-    "projectionBaseDate": "2026-12-05T18:00:00Z"
+    "projectionBaseEpisode": 7,
+    "projectionBaseDate": "2026-12-12T18:00:00Z"
   },
   {
     "mediaId": 191788,
@@ -3419,8 +2599,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-06T09:00:00Z"
+    "projectionBaseEpisode": 8,
+    "projectionBaseDate": "2026-12-13T09:00:00Z"
   },
   {
     "mediaId": 205896,
@@ -3437,13 +2617,13 @@
     "verified": true,
     "dateType": "projected",
     "projected": true,
-    "batchRelease": true,
-    "batchStartEpisode": 6,
-    "batchEndEpisode": 7,
-    "episodeRangeLabel": "6–7",
+    "batchRelease": false,
+    "batchStartEpisode": null,
+    "batchEndEpisode": null,
+    "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-06T14:30:00Z"
+    "projectionBaseEpisode": 8,
+    "projectionBaseDate": "2026-12-13T14:30:00Z"
   },
   {
     "mediaId": 196974,
@@ -3465,14 +2645,14 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 3,
-    "projectionBaseDate": "2026-12-01T16:00:00Z"
+    "projectionBaseEpisode": 4,
+    "projectionBaseDate": "2026-12-08T16:00:00Z"
   },
   {
     "mediaId": 176314,
     "idMal": 58518,
     "title": "Sasaki and Peeps Season 2",
-    "episodeNumber": 12,
+    "episodeNumber": 11,
     "episodeDate": "2027-01-06T13:00:00.000Z",
     "totalEpisodes": 12,
     "format": "TV",
@@ -3489,13 +2669,13 @@
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
     "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-02T13:00:00Z"
+    "projectionBaseDate": "2026-12-09T13:00:00Z"
   },
   {
     "mediaId": 211778,
     "idMal": 64084,
     "title": "The World's Strongest Witch",
-    "episodeNumber": 12,
+    "episodeNumber": 11,
     "episodeDate": "2027-01-06T13:00:00.000Z",
     "totalEpisodes": 12,
     "format": "TV",
@@ -3512,13 +2692,13 @@
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
     "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-02T13:00:00Z"
+    "projectionBaseDate": "2026-12-09T13:00:00Z"
   },
   {
     "mediaId": 152677,
     "idMal": 52480,
     "title": "The Detective Is Already Dead Season 2",
-    "episodeNumber": 12,
+    "episodeNumber": 11,
     "episodeDate": "2027-01-06T13:30:00.000Z",
     "totalEpisodes": 13,
     "format": "TV",
@@ -3535,13 +2715,13 @@
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
     "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-02T13:30:00Z"
+    "projectionBaseDate": "2026-12-09T13:30:00Z"
   },
   {
     "mediaId": 199068,
     "idMal": 62534,
     "title": "The Prince of Tennis II U-17 WORLD CUP: Final Member Selection Match",
-    "episodeNumber": 13,
+    "episodeNumber": 12,
     "episodeDate": "2027-01-06T16:00:00.000Z",
     "totalEpisodes": 13,
     "format": "TV",
@@ -3558,7 +2738,7 @@
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
     "projectionBaseEpisode": 8,
-    "projectionBaseDate": "2026-12-02T16:00:00Z"
+    "projectionBaseDate": "2026-12-09T16:00:00Z"
   },
   {
     "mediaId": 206949,
@@ -3580,8 +2760,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 3,
-    "projectionBaseDate": "2026-12-02T17:00:00Z"
+    "projectionBaseEpisode": 4,
+    "projectionBaseDate": "2026-12-09T17:00:00Z"
   },
   {
     "mediaId": 159042,
@@ -3603,8 +2783,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-02T17:00:00Z"
+    "projectionBaseEpisode": 8,
+    "projectionBaseDate": "2026-12-09T17:00:00Z"
   },
   {
     "mediaId": 206166,
@@ -3626,14 +2806,14 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 4,
-    "projectionBaseDate": "2026-12-03T04:00:00Z"
+    "projectionBaseEpisode": 5,
+    "projectionBaseDate": "2026-12-10T04:00:00Z"
   },
   {
     "mediaId": 180136,
     "idMal": 59741,
     "title": "The Exiled Heavy Knight Knows How to Game the System",
-    "episodeNumber": 26,
+    "episodeNumber": 25,
     "episodeDate": "2027-01-07T16:00:00.000Z",
     "totalEpisodes": 26,
     "format": "TV",
@@ -3650,13 +2830,13 @@
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
     "projectionBaseEpisode": 21,
-    "projectionBaseDate": "2026-12-03T16:00:00Z"
+    "projectionBaseDate": "2026-12-10T16:00:00Z"
   },
   {
     "mediaId": 212503,
     "idMal": 64254,
     "title": "The Iceblade Sorcerer Shall Rule the World II",
-    "episodeNumber": 12,
+    "episodeNumber": 11,
     "episodeDate": "2027-01-07T17:00:00.000Z",
     "totalEpisodes": 12,
     "format": "TV",
@@ -3673,7 +2853,7 @@
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
     "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-03T17:00:00Z"
+    "projectionBaseDate": "2026-12-10T17:00:00Z"
   },
   {
     "mediaId": 216895,
@@ -3695,8 +2875,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 6,
-    "projectionBaseDate": "2026-12-03T19:00:00Z"
+    "projectionBaseEpisode": 7,
+    "projectionBaseDate": "2026-12-10T19:00:00Z"
   },
   {
     "mediaId": 195516,
@@ -3718,8 +2898,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-04T15:00:00Z"
+    "projectionBaseEpisode": 8,
+    "projectionBaseDate": "2026-12-11T15:00:00Z"
   },
   {
     "mediaId": 205909,
@@ -3741,8 +2921,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 6,
-    "projectionBaseDate": "2026-12-04T16:00:00Z"
+    "projectionBaseEpisode": 7,
+    "projectionBaseDate": "2026-12-11T16:00:00Z"
   },
   {
     "mediaId": 212799,
@@ -3764,8 +2944,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 10,
-    "projectionBaseDate": "2026-12-05T15:00:00Z"
+    "projectionBaseEpisode": 11,
+    "projectionBaseDate": "2026-12-12T15:00:00Z"
   },
   {
     "mediaId": 203473,
@@ -3787,8 +2967,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-05T17:15:00Z"
+    "projectionBaseEpisode": 8,
+    "projectionBaseDate": "2026-12-12T17:15:00Z"
   },
   {
     "mediaId": 191656,
@@ -3810,8 +2990,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 6,
-    "projectionBaseDate": "2026-12-05T18:00:00Z"
+    "projectionBaseEpisode": 7,
+    "projectionBaseDate": "2026-12-12T18:00:00Z"
   },
   {
     "mediaId": 191788,
@@ -3833,8 +3013,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-06T09:00:00Z"
+    "projectionBaseEpisode": 8,
+    "projectionBaseDate": "2026-12-13T09:00:00Z"
   },
   {
     "mediaId": 205896,
@@ -3851,13 +3031,13 @@
     "verified": true,
     "dateType": "projected",
     "projected": true,
-    "batchRelease": true,
-    "batchStartEpisode": 6,
-    "batchEndEpisode": 7,
-    "episodeRangeLabel": "6–7",
+    "batchRelease": false,
+    "batchStartEpisode": null,
+    "batchEndEpisode": null,
+    "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-06T14:30:00Z"
+    "projectionBaseEpisode": 8,
+    "projectionBaseDate": "2026-12-13T14:30:00Z"
   },
   {
     "mediaId": 196974,
@@ -3879,14 +3059,60 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 3,
-    "projectionBaseDate": "2026-12-01T16:00:00Z"
+    "projectionBaseEpisode": 4,
+    "projectionBaseDate": "2026-12-08T16:00:00Z"
+  },
+  {
+    "mediaId": 176314,
+    "idMal": 58518,
+    "title": "Sasaki and Peeps Season 2",
+    "episodeNumber": 12,
+    "episodeDate": "2027-01-13T13:00:00.000Z",
+    "totalEpisodes": 12,
+    "format": "TV",
+    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx176314-lpvca6vjmkeO.jpg",
+    "delayed": false,
+    "delayedIndefinitely": false,
+    "delayedText": null,
+    "verified": true,
+    "dateType": "projected",
+    "projected": true,
+    "batchRelease": false,
+    "batchStartEpisode": null,
+    "batchEndEpisode": null,
+    "episodeRangeLabel": null,
+    "source": "SeaDub/projection",
+    "projectionBaseEpisode": 7,
+    "projectionBaseDate": "2026-12-09T13:00:00Z"
+  },
+  {
+    "mediaId": 211778,
+    "idMal": 64084,
+    "title": "The World's Strongest Witch",
+    "episodeNumber": 12,
+    "episodeDate": "2027-01-13T13:00:00.000Z",
+    "totalEpisodes": 12,
+    "format": "TV",
+    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx211778-0MXK5HqVFBYH.jpg",
+    "delayed": false,
+    "delayedIndefinitely": false,
+    "delayedText": null,
+    "verified": true,
+    "dateType": "projected",
+    "projected": true,
+    "batchRelease": false,
+    "batchStartEpisode": null,
+    "batchEndEpisode": null,
+    "episodeRangeLabel": null,
+    "source": "SeaDub/projection",
+    "projectionBaseEpisode": 7,
+    "projectionBaseDate": "2026-12-09T13:00:00Z"
   },
   {
     "mediaId": 152677,
     "idMal": 52480,
     "title": "The Detective Is Already Dead Season 2",
-    "episodeNumber": 13,
+    "episodeNumber": 12,
     "episodeDate": "2027-01-13T13:30:00.000Z",
     "totalEpisodes": 13,
     "format": "TV",
@@ -3903,7 +3129,30 @@
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
     "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-02T13:30:00Z"
+    "projectionBaseDate": "2026-12-09T13:30:00Z"
+  },
+  {
+    "mediaId": 199068,
+    "idMal": 62534,
+    "title": "The Prince of Tennis II U-17 WORLD CUP: Final Member Selection Match",
+    "episodeNumber": 13,
+    "episodeDate": "2027-01-13T16:00:00.000Z",
+    "totalEpisodes": 13,
+    "format": "TV",
+    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx199068-2afNaytl50Ko.png",
+    "delayed": false,
+    "delayedIndefinitely": false,
+    "delayedText": null,
+    "verified": true,
+    "dateType": "projected",
+    "projected": true,
+    "batchRelease": false,
+    "batchStartEpisode": null,
+    "batchEndEpisode": null,
+    "episodeRangeLabel": null,
+    "source": "SeaDub/projection",
+    "projectionBaseEpisode": 8,
+    "projectionBaseDate": "2026-12-09T16:00:00Z"
   },
   {
     "mediaId": 206949,
@@ -3925,8 +3174,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 3,
-    "projectionBaseDate": "2026-12-02T17:00:00Z"
+    "projectionBaseEpisode": 4,
+    "projectionBaseDate": "2026-12-09T17:00:00Z"
   },
   {
     "mediaId": 206166,
@@ -3948,8 +3197,54 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 4,
-    "projectionBaseDate": "2026-12-03T04:00:00Z"
+    "projectionBaseEpisode": 5,
+    "projectionBaseDate": "2026-12-10T04:00:00Z"
+  },
+  {
+    "mediaId": 180136,
+    "idMal": 59741,
+    "title": "The Exiled Heavy Knight Knows How to Game the System",
+    "episodeNumber": 26,
+    "episodeDate": "2027-01-14T16:00:00.000Z",
+    "totalEpisodes": 26,
+    "format": "TV",
+    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx180136-gtMTCRlOD4OE.jpg",
+    "delayed": false,
+    "delayedIndefinitely": false,
+    "delayedText": null,
+    "verified": true,
+    "dateType": "projected",
+    "projected": true,
+    "batchRelease": false,
+    "batchStartEpisode": null,
+    "batchEndEpisode": null,
+    "episodeRangeLabel": null,
+    "source": "SeaDub/projection",
+    "projectionBaseEpisode": 21,
+    "projectionBaseDate": "2026-12-10T16:00:00Z"
+  },
+  {
+    "mediaId": 212503,
+    "idMal": 64254,
+    "title": "The Iceblade Sorcerer Shall Rule the World II",
+    "episodeNumber": 12,
+    "episodeDate": "2027-01-14T17:00:00.000Z",
+    "totalEpisodes": 12,
+    "format": "TV",
+    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx212503-sXBpRZr96c4e.jpg",
+    "delayed": false,
+    "delayedIndefinitely": false,
+    "delayedText": null,
+    "verified": true,
+    "dateType": "projected",
+    "projected": true,
+    "batchRelease": false,
+    "batchStartEpisode": null,
+    "batchEndEpisode": null,
+    "episodeRangeLabel": null,
+    "source": "SeaDub/projection",
+    "projectionBaseEpisode": 7,
+    "projectionBaseDate": "2026-12-10T17:00:00Z"
   },
   {
     "mediaId": 216895,
@@ -3971,8 +3266,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 6,
-    "projectionBaseDate": "2026-12-03T19:00:00Z"
+    "projectionBaseEpisode": 7,
+    "projectionBaseDate": "2026-12-10T19:00:00Z"
   },
   {
     "mediaId": 205909,
@@ -3994,8 +3289,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 6,
-    "projectionBaseDate": "2026-12-04T16:00:00Z"
+    "projectionBaseEpisode": 7,
+    "projectionBaseDate": "2026-12-11T16:00:00Z"
   },
   {
     "mediaId": 212799,
@@ -4017,8 +3312,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 10,
-    "projectionBaseDate": "2026-12-05T15:00:00Z"
+    "projectionBaseEpisode": 11,
+    "projectionBaseDate": "2026-12-12T15:00:00Z"
   },
   {
     "mediaId": 191656,
@@ -4040,8 +3335,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 6,
-    "projectionBaseDate": "2026-12-05T18:00:00Z"
+    "projectionBaseEpisode": 7,
+    "projectionBaseDate": "2026-12-12T18:00:00Z"
   },
   {
     "mediaId": 191788,
@@ -4063,8 +3358,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-06T09:00:00Z"
+    "projectionBaseEpisode": 8,
+    "projectionBaseDate": "2026-12-13T09:00:00Z"
   },
   {
     "mediaId": 196974,
@@ -4086,8 +3381,31 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 3,
-    "projectionBaseDate": "2026-12-01T16:00:00Z"
+    "projectionBaseEpisode": 4,
+    "projectionBaseDate": "2026-12-08T16:00:00Z"
+  },
+  {
+    "mediaId": 152677,
+    "idMal": 52480,
+    "title": "The Detective Is Already Dead Season 2",
+    "episodeNumber": 13,
+    "episodeDate": "2027-01-20T13:30:00.000Z",
+    "totalEpisodes": 13,
+    "format": "TV",
+    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx152677-gtJbgjE94lCN.png",
+    "delayed": false,
+    "delayedIndefinitely": false,
+    "delayedText": null,
+    "verified": true,
+    "dateType": "projected",
+    "projected": true,
+    "batchRelease": false,
+    "batchStartEpisode": null,
+    "batchEndEpisode": null,
+    "episodeRangeLabel": null,
+    "source": "SeaDub/projection",
+    "projectionBaseEpisode": 7,
+    "projectionBaseDate": "2026-12-09T13:30:00Z"
   },
   {
     "mediaId": 206949,
@@ -4109,8 +3427,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 3,
-    "projectionBaseDate": "2026-12-02T17:00:00Z"
+    "projectionBaseEpisode": 4,
+    "projectionBaseDate": "2026-12-09T17:00:00Z"
   },
   {
     "mediaId": 206166,
@@ -4132,8 +3450,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 4,
-    "projectionBaseDate": "2026-12-03T04:00:00Z"
+    "projectionBaseEpisode": 5,
+    "projectionBaseDate": "2026-12-10T04:00:00Z"
   },
   {
     "mediaId": 212799,
@@ -4155,8 +3473,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 10,
-    "projectionBaseDate": "2026-12-05T15:00:00Z"
+    "projectionBaseEpisode": 11,
+    "projectionBaseDate": "2026-12-12T15:00:00Z"
   },
   {
     "mediaId": 191788,
@@ -4178,8 +3496,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-06T09:00:00Z"
+    "projectionBaseEpisode": 8,
+    "projectionBaseDate": "2026-12-13T09:00:00Z"
   },
   {
     "mediaId": 196974,
@@ -4201,8 +3519,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 3,
-    "projectionBaseDate": "2026-12-01T16:00:00Z"
+    "projectionBaseEpisode": 4,
+    "projectionBaseDate": "2026-12-08T16:00:00Z"
   },
   {
     "mediaId": 206949,
@@ -4224,8 +3542,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 3,
-    "projectionBaseDate": "2026-12-02T17:00:00Z"
+    "projectionBaseEpisode": 4,
+    "projectionBaseDate": "2026-12-09T17:00:00Z"
   },
   {
     "mediaId": 206166,
@@ -4247,8 +3565,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 4,
-    "projectionBaseDate": "2026-12-03T04:00:00Z"
+    "projectionBaseEpisode": 5,
+    "projectionBaseDate": "2026-12-10T04:00:00Z"
   },
   {
     "mediaId": 212799,
@@ -4270,8 +3588,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 10,
-    "projectionBaseDate": "2026-12-05T15:00:00Z"
+    "projectionBaseEpisode": 11,
+    "projectionBaseDate": "2026-12-12T15:00:00Z"
   },
   {
     "mediaId": 191788,
@@ -4293,8 +3611,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-06T09:00:00Z"
+    "projectionBaseEpisode": 8,
+    "projectionBaseDate": "2026-12-13T09:00:00Z"
   },
   {
     "mediaId": 196974,
@@ -4316,8 +3634,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 3,
-    "projectionBaseDate": "2026-12-01T16:00:00Z"
+    "projectionBaseEpisode": 4,
+    "projectionBaseDate": "2026-12-08T16:00:00Z"
   },
   {
     "mediaId": 206949,
@@ -4339,8 +3657,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 3,
-    "projectionBaseDate": "2026-12-02T17:00:00Z"
+    "projectionBaseEpisode": 4,
+    "projectionBaseDate": "2026-12-09T17:00:00Z"
   },
   {
     "mediaId": 212799,
@@ -4362,8 +3680,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 10,
-    "projectionBaseDate": "2026-12-05T15:00:00Z"
+    "projectionBaseEpisode": 11,
+    "projectionBaseDate": "2026-12-12T15:00:00Z"
   },
   {
     "mediaId": 191788,
@@ -4385,8 +3703,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-06T09:00:00Z"
+    "projectionBaseEpisode": 8,
+    "projectionBaseDate": "2026-12-13T09:00:00Z"
   },
   {
     "mediaId": 196974,
@@ -4408,8 +3726,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 3,
-    "projectionBaseDate": "2026-12-01T16:00:00Z"
+    "projectionBaseEpisode": 4,
+    "projectionBaseDate": "2026-12-08T16:00:00Z"
   },
   {
     "mediaId": 206949,
@@ -4431,8 +3749,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 3,
-    "projectionBaseDate": "2026-12-02T17:00:00Z"
+    "projectionBaseEpisode": 4,
+    "projectionBaseDate": "2026-12-09T17:00:00Z"
   },
   {
     "mediaId": 212799,
@@ -4454,8 +3772,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 10,
-    "projectionBaseDate": "2026-12-05T15:00:00Z"
+    "projectionBaseEpisode": 11,
+    "projectionBaseDate": "2026-12-12T15:00:00Z"
   },
   {
     "mediaId": 191788,
@@ -4477,8 +3795,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-06T09:00:00Z"
+    "projectionBaseEpisode": 8,
+    "projectionBaseDate": "2026-12-13T09:00:00Z"
   },
   {
     "mediaId": 196974,
@@ -4500,8 +3818,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 3,
-    "projectionBaseDate": "2026-12-01T16:00:00Z"
+    "projectionBaseEpisode": 4,
+    "projectionBaseDate": "2026-12-08T16:00:00Z"
   },
   {
     "mediaId": 206949,
@@ -4523,8 +3841,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 3,
-    "projectionBaseDate": "2026-12-02T17:00:00Z"
+    "projectionBaseEpisode": 4,
+    "projectionBaseDate": "2026-12-09T17:00:00Z"
   },
   {
     "mediaId": 191788,
@@ -4546,8 +3864,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-06T09:00:00Z"
+    "projectionBaseEpisode": 8,
+    "projectionBaseDate": "2026-12-13T09:00:00Z"
   },
   {
     "mediaId": 196974,
@@ -4569,8 +3887,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 3,
-    "projectionBaseDate": "2026-12-01T16:00:00Z"
+    "projectionBaseEpisode": 4,
+    "projectionBaseDate": "2026-12-08T16:00:00Z"
   },
   {
     "mediaId": 206949,
@@ -4592,8 +3910,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 3,
-    "projectionBaseDate": "2026-12-02T17:00:00Z"
+    "projectionBaseEpisode": 4,
+    "projectionBaseDate": "2026-12-09T17:00:00Z"
   },
   {
     "mediaId": 191788,
@@ -4615,8 +3933,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 7,
-    "projectionBaseDate": "2026-12-06T09:00:00Z"
+    "projectionBaseEpisode": 8,
+    "projectionBaseDate": "2026-12-13T09:00:00Z"
   },
   {
     "mediaId": 196974,
@@ -4638,8 +3956,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 3,
-    "projectionBaseDate": "2026-12-01T16:00:00Z"
+    "projectionBaseEpisode": 4,
+    "projectionBaseDate": "2026-12-08T16:00:00Z"
   },
   {
     "mediaId": 206949,
@@ -4661,7 +3979,7 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 3,
-    "projectionBaseDate": "2026-12-02T17:00:00Z"
+    "projectionBaseEpisode": 4,
+    "projectionBaseDate": "2026-12-09T17:00:00Z"
   }
 ]
