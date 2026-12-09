@@ -210,6 +210,27 @@
     "source": "RockinChaos/AniSchedule"
   },
   {
+    "mediaId": 171026,
+    "idMal": 57369,
+    "title": "Ya Boy Kongming! Road to Summer Sonia",
+    "episodeNumber": 1,
+    "episodeDate": "2026-12-09T17:00:00Z",
+    "totalEpisodes": 1,
+    "format": "MOVIE",
+    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx171026-vGW0uvrXjrxn.jpg",
+    "delayed": false,
+    "delayedIndefinitely": false,
+    "delayedText": null,
+    "verified": false,
+    "dateType": "confirmed",
+    "projected": false,
+    "batchRelease": false,
+    "batchStartEpisode": null,
+    "batchEndEpisode": null,
+    "episodeRangeLabel": null,
+    "source": "RockinChaos/AniSchedule"
+  },
+  {
     "mediaId": 159042,
     "idMal": 53913,
     "title": "Reincarnated as a Sword Season 2",
