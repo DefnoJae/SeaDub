@@ -1,18 +1,5 @@
 [
   {
-    "mediaId": 198113,
-    "idMal": 62391,
-    "title": null,
-    "format": "TV",
-    "duration": 24,
-    "episodeNumber": 9,
-    "episodeDate": "2026-06-22T23:30:00Z",
-    "addedAt": "2026-06-23T22:12:21Z",
-    "dateType": "historical",
-    "projected": false,
-    "source": "RockinChaos/AniSchedule"
-  },
-  {
     "mediaId": 183661,
     "idMal": 60226,
     "title": null,
