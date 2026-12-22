@@ -1,31 +1,5 @@
 [
   {
-    "mediaId": 178005,
-    "idMal": 59047,
-    "title": null,
-    "format": "ONA",
-    "duration": 24,
-    "episodeNumber": 8,
-    "episodeDate": "2026-06-25T15:00:00Z",
-    "addedAt": "2026-06-25T15:00:18Z",
-    "dateType": "historical",
-    "projected": false,
-    "source": "RockinChaos/AniSchedule"
-  },
-  {
-    "mediaId": 186497,
-    "idMal": 60852,
-    "title": null,
-    "format": "TV",
-    "duration": 24,
-    "episodeNumber": 13,
-    "episodeDate": "2026-06-25T15:30:00Z",
-    "addedAt": "2026-06-25T15:30:07Z",
-    "dateType": "historical",
-    "projected": false,
-    "source": "RockinChaos/AniSchedule"
-  },
-  {
     "mediaId": 192808,
     "idMal": 61687,
     "title": null,
@@ -17194,6 +17168,45 @@
     "episodeNumber": 7,
     "episodeDate": "2026-12-21T14:30:00Z",
     "addedAt": "2026-12-21T14:30:13Z",
+    "dateType": "historical",
+    "projected": false,
+    "source": "RockinChaos/AniSchedule"
+  },
+  {
+    "mediaId": 207329,
+    "idMal": 63431,
+    "title": null,
+    "format": "TV",
+    "duration": 24,
+    "episodeNumber": 12,
+    "episodeDate": "2026-12-22T15:30:00Z",
+    "addedAt": "2026-12-22T15:30:09Z",
+    "dateType": "historical",
+    "projected": false,
+    "source": "RockinChaos/AniSchedule"
+  },
+  {
+    "mediaId": 196974,
+    "idMal": 62171,
+    "title": null,
+    "format": "TV",
+    "duration": 24,
+    "episodeNumber": 6,
+    "episodeDate": "2026-12-22T16:00:00Z",
+    "addedAt": "2026-12-22T16:00:23Z",
+    "dateType": "historical",
+    "projected": false,
+    "source": "RockinChaos/AniSchedule"
+  },
+  {
+    "mediaId": 21,
+    "idMal": 21,
+    "title": null,
+    "format": "TV",
+    "duration": 24,
+    "episodeNumber": 1165,
+    "episodeDate": "2026-12-22T17:00:00Z",
+    "addedAt": "2026-12-22T17:00:17Z",
     "dateType": "historical",
     "projected": false,
     "source": "RockinChaos/AniSchedule"
