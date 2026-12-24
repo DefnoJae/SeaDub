@@ -1,10 +1,10 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-23T20:24:35.980Z",
+  "updatedAt": "2026-12-24T00:37:01.752Z",
   "scheduleItems": 122,
   "confirmedScheduleItems": 42,
   "projectedScheduleItems": 80,
-  "feedItems": 1332,
+  "feedItems": 1327,
   "calendarItems": 1439,
   "historyDays": 180,
   "futureDays": 90,
