@@ -1,11 +1,11 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-25T07:19:47.628Z",
+  "updatedAt": "2026-12-25T14:58:45.673Z",
   "scheduleItems": 126,
   "confirmedScheduleItems": 45,
   "projectedScheduleItems": 81,
   "feedItems": 1326,
-  "calendarItems": 1435,
+  "calendarItems": 1434,
   "historyDays": 180,
   "futureDays": 90,
   "source": "RockinChaos/AniSchedule",
