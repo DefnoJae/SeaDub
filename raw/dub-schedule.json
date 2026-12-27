@@ -696,27 +696,6 @@
     "source": "RockinChaos/AniSchedule"
   },
   {
-    "mediaId": 212799,
-    "idMal": 64326,
-    "title": "The Seven Knights of the Marronnier Kingdom",
-    "episodeNumber": 12,
-    "episodeDate": "2026-12-26T15:00:00Z",
-    "totalEpisodes": 20,
-    "format": "TV",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx212799-n7WDdic7IL1z.png",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "confirmed",
-    "projected": false,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "RockinChaos/AniSchedule"
-  },
-  {
     "mediaId": 203473,
     "idMal": 63053,
     "title": "HORROR COLLECTOR",
@@ -1251,6 +1230,27 @@
     "projectionBaseDate": "2026-12-26T02:00:00Z"
   },
   {
+    "mediaId": 212799,
+    "idMal": 64326,
+    "title": "The Seven Knights of the Marronnier Kingdom",
+    "episodeNumber": 13,
+    "episodeDate": "2027-01-02T15:00:00Z",
+    "totalEpisodes": 20,
+    "format": "TV",
+    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx212799-n7WDdic7IL1z.png",
+    "delayed": false,
+    "delayedIndefinitely": false,
+    "delayedText": "Delayed",
+    "verified": true,
+    "dateType": "confirmed",
+    "projected": false,
+    "batchRelease": false,
+    "batchStartEpisode": null,
+    "batchEndEpisode": null,
+    "episodeRangeLabel": null,
+    "source": "RockinChaos/AniSchedule"
+  },
+  {
     "mediaId": 195604,
     "idMal": 61967,
     "title": "Black Clover Season 2",
@@ -1271,29 +1271,6 @@
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
     "projectionBaseEpisode": 11,
-    "projectionBaseDate": "2026-12-26T15:00:00Z"
-  },
-  {
-    "mediaId": 212799,
-    "idMal": 64326,
-    "title": "The Seven Knights of the Marronnier Kingdom",
-    "episodeNumber": 13,
-    "episodeDate": "2027-01-02T15:00:00.000Z",
-    "totalEpisodes": 20,
-    "format": "TV",
-    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx212799-n7WDdic7IL1z.png",
-    "delayed": false,
-    "delayedIndefinitely": false,
-    "delayedText": null,
-    "verified": true,
-    "dateType": "projected",
-    "projected": true,
-    "batchRelease": false,
-    "batchStartEpisode": null,
-    "batchEndEpisode": null,
-    "episodeRangeLabel": null,
-    "source": "SeaDub/projection",
-    "projectionBaseEpisode": 12,
     "projectionBaseDate": "2026-12-26T15:00:00Z"
   },
   {
@@ -1774,8 +1751,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 12,
-    "projectionBaseDate": "2026-12-26T15:00:00Z"
+    "projectionBaseEpisode": 13,
+    "projectionBaseDate": "2027-01-02T15:00:00Z"
   },
   {
     "mediaId": 203473,
@@ -2050,8 +2027,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 12,
-    "projectionBaseDate": "2026-12-26T15:00:00Z"
+    "projectionBaseEpisode": 13,
+    "projectionBaseDate": "2027-01-02T15:00:00Z"
   },
   {
     "mediaId": 133007,
@@ -2209,8 +2186,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 12,
-    "projectionBaseDate": "2026-12-26T15:00:00Z"
+    "projectionBaseEpisode": 13,
+    "projectionBaseDate": "2027-01-02T15:00:00Z"
   },
   {
     "mediaId": 196974,
@@ -2324,8 +2301,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 12,
-    "projectionBaseDate": "2026-12-26T15:00:00Z"
+    "projectionBaseEpisode": 13,
+    "projectionBaseDate": "2027-01-02T15:00:00Z"
   },
   {
     "mediaId": 196974,
@@ -2416,8 +2393,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 12,
-    "projectionBaseDate": "2026-12-26T15:00:00Z"
+    "projectionBaseEpisode": 13,
+    "projectionBaseDate": "2027-01-02T15:00:00Z"
   },
   {
     "mediaId": 196974,
@@ -2508,8 +2485,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 12,
-    "projectionBaseDate": "2026-12-26T15:00:00Z"
+    "projectionBaseEpisode": 13,
+    "projectionBaseDate": "2027-01-02T15:00:00Z"
   },
   {
     "mediaId": 196974,
@@ -2577,8 +2554,8 @@
     "batchEndEpisode": null,
     "episodeRangeLabel": null,
     "source": "SeaDub/projection",
-    "projectionBaseEpisode": 12,
-    "projectionBaseDate": "2026-12-26T15:00:00Z"
+    "projectionBaseEpisode": 13,
+    "projectionBaseDate": "2027-01-02T15:00:00Z"
   },
   {
     "mediaId": 196974,
