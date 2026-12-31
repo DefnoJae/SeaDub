@@ -336,6 +336,27 @@
     "source": "RockinChaos/AniSchedule"
   },
   {
+    "mediaId": 213497,
+    "idMal": 64467,
+    "title": "The Fledgling Demon Lord's Starter Shop",
+    "episodeNumber": 1,
+    "episodeDate": "2026-12-31T14:30:00Z",
+    "totalEpisodes": null,
+    "format": "ONA",
+    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213497-bi5uWSWWtGmH.jpg",
+    "delayed": false,
+    "delayedIndefinitely": false,
+    "delayedText": null,
+    "verified": false,
+    "dateType": "confirmed",
+    "projected": false,
+    "batchRelease": false,
+    "batchStartEpisode": null,
+    "batchEndEpisode": null,
+    "episodeRangeLabel": null,
+    "source": "RockinChaos/AniSchedule"
+  },
+  {
     "mediaId": 206814,
     "idMal": 63367,
     "title": "Dragon Ball Super: Beerus",
@@ -2881,5 +2902,28 @@
     "source": "SeaDub/projection",
     "projectionBaseEpisode": 7,
     "projectionBaseDate": "2026-12-29T16:00:00Z"
+  },
+  {
+    "mediaId": 206949,
+    "idMal": 63382,
+    "title": "Nia Liston: The Merciless Maiden",
+    "episodeNumber": 20,
+    "episodeDate": "2027-03-31T17:00:00.000Z",
+    "totalEpisodes": 25,
+    "format": "TV",
+    "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx206949-4HYI3YuP0eLI.png",
+    "delayed": false,
+    "delayedIndefinitely": false,
+    "delayedText": null,
+    "verified": true,
+    "dateType": "projected",
+    "projected": true,
+    "batchRelease": false,
+    "batchStartEpisode": null,
+    "batchEndEpisode": null,
+    "episodeRangeLabel": null,
+    "source": "SeaDub/projection",
+    "projectionBaseEpisode": 7,
+    "projectionBaseDate": "2026-12-30T17:00:00Z"
   }
 ]
