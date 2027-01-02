@@ -17613,5 +17613,31 @@
     "dateType": "historical",
     "projected": false,
     "source": "RockinChaos/AniSchedule"
+  },
+  {
+    "mediaId": 187331,
+    "idMal": 61142,
+    "title": null,
+    "format": "TV_SHORT",
+    "duration": 12,
+    "episodeNumber": 6,
+    "episodeDate": "2027-01-02T02:00:00Z",
+    "addedAt": "2027-01-02T02:00:14Z",
+    "dateType": "historical",
+    "projected": false,
+    "source": "RockinChaos/AniSchedule"
+  },
+  {
+    "mediaId": 211877,
+    "idMal": 64131,
+    "title": null,
+    "format": "TV_SHORT",
+    "duration": 12,
+    "episodeNumber": 3,
+    "episodeDate": "2027-01-02T02:30:00Z",
+    "addedAt": "2027-01-02T02:30:15Z",
+    "dateType": "historical",
+    "projected": false,
+    "source": "RockinChaos/AniSchedule"
   }
 ]
